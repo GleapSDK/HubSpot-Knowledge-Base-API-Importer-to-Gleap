@@ -18,7 +18,7 @@
     "@tiptap/extension-mention": "^2.0.0-beta.95",
     "@tiptap/extension-text-style": "^2.0.0-beta.196",
     "@tiptap/extension-youtube": "^2.0.0-beta.202",
-    "@tiptap/html": "^2.0.0-beta.173",
+    "@tiptap/html": "^3.35.3",
     "@tiptap/starter-kit": "^2.0.0-beta.183",
     "@tiptap/suggestion": "^2.0.0-beta.202",
     "axios": "^1.4.0",
